@@ -25,11 +25,7 @@ load(
     "encode_raw_string_as_crate_name",
 )
 
-visibility([
-    "//net/proto2/compiler/stubby/...",
-    "//rust/...",
-    "//third_party/crubit/rs_bindings_from_cc/...",
-])
+visibility(["//visibility:public"])
 
 CrateMappingInfo = provider(
     doc = "Struct mapping crate name to the .proto import paths",
