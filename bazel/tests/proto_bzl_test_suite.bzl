@@ -18,7 +18,9 @@ def bzl_test_suite(
         attrs = {},
         testing_aspect = testing_aspect,
         provider_subject_factories = [],
-        config_settings = {}):
+        config_settings = {},
+        analysis_test = analysis_test,
+        **kwargs):
     """Defines a test suite for bzl analysis tests.
 
     Args:
@@ -44,6 +46,7 @@ def bzl_test_suite(
                 config_settings = config_settings,
                 testing_aspect = testing_aspect,
                 attrs = attrs,
+                **kwargs
             )
             test_names.append(test_name)
 
